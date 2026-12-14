@@ -1,0 +1,22 @@
+# 本地密钥和个人资料
+.env
+.env.*
+*.pem
+*.key
+*.local.json
+*.log
+*.pdf
+*.docx
+*.png
+!icons/icon16.png
+!icons/icon48.png
+!icons/icon128.png
+*.jpg
+*.jpeg
+*.webp
+*.zip
+*.crx
+private/
+screenshots/
+.DS_Store
+Thumbs.db
